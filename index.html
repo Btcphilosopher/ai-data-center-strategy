@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Cloud Infrastructure Strategy</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    /* ===== AWS-Inspired Aesthetic ===== */
+    body {
+      font-family: "Amazon Ember", "Helvetica Neue", Arial, sans-serif;
+      margin: 0;
+      background-color: #f8f9fa;
+      color: #232f3e;
+      line-height: 1.6;
+    }
+
+    nav {
+      background-color: #252f3e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav h2 {
+      margin: 0;
+      font-weight: 700;
+    }
+
+    nav a {
+      color: #ff9900;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin: 2rem auto;
+      padding: 3rem 2rem;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    h1, h2 {
+      color: #232f3e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    canvas {
+      margin-top: 1rem;
+      width: 100% !important;
+      height: 400px !important;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #232f3e;
+      color: white;
+    }
+
+    a {
+      color: #0073bb;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>AI Infrastructure</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#market">Market</a>
+      <a href="#strategy">Strategy</a>
+      <a href="#financials">Financials</a>
+      <a href="#tech">Technology</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <h1>AI Cloud Infrastructure Strategy</h1>
+    <p>
+      The global shift to AI computing is driving exponential demand for data center capacity.
+      By 2030, global AI data center CapEx is projected to exceed <strong>$7 trillion</strong>,
+      and power demand will more than double. This proposal outlines a 3–5 year global
+      investment strategy focusing on high-efficiency, AI-optimized data centers and cloud
+      storage infrastructure.
+    </p>
+  </section>
+
+  <section id="market">
+    <h2>Market Outlook 2025–2030</h2>
+    <p>
+      AI training and inference workloads are expanding rapidly, driving both semiconductor
+      growth and infrastructure investment. GPU and accelerator demand is surging, with
+      NVIDIA, AMD, and emerging custom silicon (AWS Graviton, Google TPU) leading the charge.
+    </p>
+
+    <canvas id="chipMarketChart"></canvas>
+    <p><em>Chart 1: Projected Global AI Chip Market ($ billions)</em></p>
+
+    <canvas id="powerDemandChart"></canvas>
+    <p><em>Chart 2: Global Data Center Power Demand (GW)</em></p>
+
+    <canvas id="coolingChart"></canvas>
+    <p><em>Chart 3: Cooling Technology Adoption (%)</em></p>
+  </section>
+
+  <section id="strategy">
+    <h2>Strategic Plan (3–5 Years)</h2>
+    <p><strong>Phase 1 (Years 1–2):</strong> Deploy 50–100 MW modular data centers in key low-cost
+    regions (Scandinavia, US Midwest, Singapore). Prioritize renewable grid connectivity and
+    scalable power.</p>
+
+    <p><strong>Phase 2 (Years 3–5):</strong> Expand to 300+ MW capacity across multiple regions.
+    Optimize utilization (>80%) and secure 10-year colocation and cloud hosting contracts with AI
+    startups, enterprise cloud providers, and sovereign data projects.</p>
+
+    <p>
+      <strong>Focus:</strong> energy efficiency, liquid cooling, hybrid cloud storage, and AI compute hosting.
+      Target 10–12% IRR on facility investment with recurring data storage revenues.
+    </p>
+  </section>
+
+  <section id="financials">
+    <h2>Financial Model Overview</h2>
+    <p>
+      AI data centers are capital-intensive. Typical builds require ~$10–$20M per MW of capacity.
+      With current leasing rates (~$160/kW-month), a 30 MW facility can generate ~$100M annual
+      recurring revenue at 85% utilization.
+    </p>
+
+    <table>
+      <tr><th>Metric</th><th>Value</th></tr>
+      <tr><td>CapEx / MW</td><td>$12M (AI-optimized)</td></tr>
+      <tr><td>Lease Price</td><td>$160 / kW-month</td></tr>
+      <tr><td>Annual Revenue (30 MW)</td><td>$100M</td></tr>
+      <tr><td>Operating Margin</td><td>35–40%</td></tr>
+      <tr><td>IRR Target</td><td>10–12%</td></tr>
+    </table>
+
+    <canvas id="revenueChart"></canvas>
+    <p><em>Chart 4: Projected Revenue Growth (30 MW Facility, $M)</em></p>
+  </section>
+
+  <section id="tech">
+    <h2>Semiconductors & Cooling Innovation</h2>
+    <p>
+      The AI compute stack is dominated by advanced GPUs and custom ASICs. NVIDIA retains ~93%
+      of AI GPU market share, but hyperscalers’ in-house chips (e.g., AWS Trainium, Google TPU)
+      will gain share through 2030. On the infrastructure side, cooling innovation is critical:
+      immersion and liquid cooling adoption is projected to reach 45% of all new builds by 2030.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>About & Contact</h2>
+    <p>
+      <strong>AI Infrastructure Ventures</strong> is focused on global data hosting and cloud
+      infrastructure investments, combining real-estate and high-performance computing
+      expertise to capture long-term growth in the AI economy.
+    </p>
+    <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+  </section>
+
+  <footer>
+    © 2025 AI Infrastructure Ventures — All Rights Reserved
+  </footer>
+
+  <script>
+    // === Chart 1: AI Chip Market ===
+    new Chart(document.getElementById('chipMarketChart'), {
+      type: 'line',
+      data: {
+        labels: ['2024','2025','2026','2027','2028','2029','2030'],
+        datasets: [{
+          label: 'AI Chip Market ($B)',
+          data: [209, 260, 315, 380, 440, 470, 492],
+          borderColor: '#ff9900',
+          backgroundColor: 'rgba(255,153,0,0.2)',
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+    // === Chart 2: Power Demand ===
+    new Chart(document.getElementById('powerDemandChart'), {
+      type: 'bar',
+      data: {
+        labels: ['2024','2025','2026','2027','2028','2029','2030'],
+        datasets: [{
+          label: 'Power Demand (GW)',
+          data: [65, 75, 88, 100, 115, 125, 135],
+          backgroundColor: '#0073bb'
+        }]
+      },
+      options: { responsive: true }
+    });
+
+    // === Chart 3: Cooling Adoption ===
+    new Chart(document.getElementById('coolingChart'), {
+      type: 'line',
+      data: {
+        labels: ['2024','2025','2026','2027','2028','2029','2030'],
+        datasets: [{
+          label: 'Liquid & Immersion Cooling Adoption (%)',
+          data: [10, 18, 24, 30, 37, 42, 45],
+          borderColor: '#00a1c9',
+          backgroundColor: 'rgba(0,161,201,0.2)',
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: { responsive: true, plugins: { legend: { display: false } } }
+    });
+
+    // === Chart 4: Revenue Projection ===
+    new Chart(document.getElementById('revenueChart'), {
+      type: 'bar',
+      data: {
+        labels: ['2025','2026','2027','2028','2029','2030'],
+        datasets: [{
+          label: 'Annual Revenue ($M)',
+          data: [100, 118, 132, 150, 168, 185],
+          backgroundColor: '#ff9900'
+        }]
+      },
+      options: { responsive: true }
+    });
+  </script>
+</body>
+</html>
+
